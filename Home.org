@@ -1,0 +1,5 @@
+Welcome to the BCplus wiki!
+
+* Localized Version
+- [[de/home][Deutsch]]
+
