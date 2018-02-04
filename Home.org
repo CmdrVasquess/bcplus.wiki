@@ -1,5 +1,10 @@
-Welcome to the BCplus wiki!
+* BC+ – Board Computer+ for Elite Dangerous
 
-* Localized Version
+*Localized Versions*
 - [[de/home][Deutsch]]
 
+** Download
+
+** Installation
+
+** Running BC+
