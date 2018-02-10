@@ -1,4 +1,4 @@
-* BC+ – Board Computer+ for Elite Dangerous
+[[https://github.com/CmdrVasquess/BCplus/raw/master/bcplus.d/s/img/Logo.png]] *BoardComputer+ for Elite Dangerous*
 
 *Localized Versions*
 - [[de/home][Deutsch]]
