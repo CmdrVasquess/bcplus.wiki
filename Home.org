@@ -1,10 +1,3 @@
 [[https://github.com/CmdrVasquess/BCplus/raw/master/bcplus.d/s/img/Logo.png]] *BoardComputer+ for Elite Dangerous*
 
-*Localized Versions*
-- [[de/home][Deutsch]]
-
-** Download
-
-** Installation
-
-** Running BC+
+[[https://cmdrvasquess.github.io/BCplus/][User Documentation]]
